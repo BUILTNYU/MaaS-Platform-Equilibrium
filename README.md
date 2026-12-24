@@ -6,6 +6,12 @@ The model takes the network structure of the operators, travelers' and operators
 
 The tool is coded in Python 3.8.5.
 
+**Reference:**
+
+If you use this tool, please cite:
+
+> Liu, B., & Chow, J. Y. J. (2024). On-demand mobility-as-a-Service platform assignment games with guaranteed stable outcomes. *Transportation Research Part B: Methodological*, 188, 103060. https://doi.org/10.1016/j.trb.2024.103060
+
 **Model inputs:**
 - Demand:
   - Number of travelers of each origin-destination (OD) pair for each traveler class considered.
